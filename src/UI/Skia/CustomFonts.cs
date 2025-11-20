@@ -40,7 +40,7 @@ namespace LoneEftDmaRadar.UI.Skia
             try
             {
                 byte[] neoSansStdRegular;
-                using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("LoneEftDmaRadar.NeoSansStdRegular.otf"))
+                using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("LoneEftDmaRadar.simhei.ttf"))
                 {
                     neoSansStdRegular = new byte[stream!.Length];
                     stream.ReadExactly(neoSansStdRegular);
